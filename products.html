@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <p>North Star Bakery</p>
+    <p class="brand">North Star Bakery</p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -17,40 +18,46 @@
       </ul>
     </nav>
   </header>
-  <main>
+  <main class="products">
     <h1>Our Bakery Products</h1>
     <p>Freshly baked favorites for breakfast, gifts, and celebrations.
       Prices are estimates and may vary with size and customization.</p>
-    <section>
+    <section class="panel">
       <h2>Handmade Breads</h2>
-      <img src="Bakery_c/bakery-bread_c.png"
+      <div class="bread-layout">
+        <div class="bread-item">
+      <img src="bakery-bread_c.png"
            alt="Crusty artisan bread loaves in a display case"
            width="300">
       <ul>
         <li>Sourdough and country loaves: $6–$9 each.</li>
         <li>Soft sandwich bread: $5–$7 per loaf.</li>
       </ul>
+        </div>
       <figure>
-        <img src="Bakery_c/bakery-signature-loaf_c.png"
+        <img src="bakery-signature-loaf_c.png"
              alt="Round flour-dusted loaf resting on a cloth"
              width="300">
         <figcaption>Our Signature Loaf: rustic, crusty bread
           made for sharing at the dinner table.</figcaption>
       </figure>
+      </div>
     </section>
-    <section>
+    <div class="two-column">
+    <section class="panel">
       <h2>Pastries and Cookies</h2>
       <p>Choose buttery croissants, cinnamon rolls, and assorted
         cookies for your morning coffee or afternoon break.</p>
       <p>Pricing: $2–$5 per item.</p>
     </section>
-    <section>
+    <section class="panel">
       <h2>Cakes</h2>
       <p>Celebrate birthdays and family gatherings with a
         made-to-order cake in your favorite flavor.</p>
       <p>Pricing: $25–$65, depending on size and design.</p>
-      <p><a href="contact.html">Ask about a custom order</a>.</p>
+      <p><a class="button" href="contact.html">Ask about a custom order</a></p>
     </section>
+    </div>
   </main>
   <footer>
     <p>&copy; 2026 North Star Bakery</p>

@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | North Star Bakery</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <p>North Star Bakery</p>
+    <p class="brand">North Star Bakery</p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -17,20 +18,20 @@
       </ul>
     </nav>
   </header>
-  <main>
-    <h1>Welcome to North Star Bakery</h1>
-    <img src="bakery-logo_c.png"
-         alt="North Star Bakery logo with a loaf and wheat"
-         width="250">
-    <p>Start your morning with a fresh loaf, a warm pastry, or
-      a treat to share. We bake in small batches for our neighbors.</p>
-    <section>
-      <h2>What We're Known For</h2>
-      <p>Handmade breads, buttery pastries, and cakes for special
-        occasions. Stop by on your commute or plan a family treat.</p>
+  <main class="home">
+    <section class="welcome">
+      <div class="welcome-copy">
+        <h1>Welcome to North Star Bakery</h1>
+        <p class="intro">Start your morning with a fresh loaf, a warm pastry, or
+          a treat to share. We bake in small batches for our neighbors.</p>
+        <h2>What We're Known For</h2>
+        <p>Handmade breads, buttery pastries, and cakes for special
+          occasions. Stop by on your commute or plan a family treat.</p>
+      </div>
+      <img class="bakery-logo" src="bakery-logo_c.png"
+           alt="North Star Bakery logo with a loaf and wheat">
     </section>
-    <section>
-      <h2>Featured Item of the Week: Bakery Cookies</h2>
+    <section class="featured">
       <picture>
         <source media="(min-width: 800px)"
                 srcset="bakery-feature-large_c.png">
@@ -38,14 +39,19 @@
              alt="Assorted cookies arranged in a bakery display case"
              width="300">
       </picture>
-      <p>Try a box of assorted cookies for your next gathering.</p>
-      <p><a href="products.html">Explore our bakery products</a></p>
+      <div class="featured-copy">
+        <h2>Featured Item of the Week: Bakery Cookies</h2>
+        <p>Try a box of assorted cookies for your next gathering.</p>
+        <a class="button" href="products.html">Explore our bakery products</a>
+      </div>
     </section>
-    <section>
+    <section class="visit">
+      <div>
       <h2>Visit Us</h2>
       <p>123 Main Street, in the heart of the neighborhood.</p>
       <p>Tuesday–Saturday: 7 a.m.–3 p.m.; Sunday–Monday: closed.</p>
-      <p><a href="contact.html">Request a pre-order</a></p>
+      </div>
+      <a class="button" href="contact.html">Request a pre-order</a>
     </section>
   </main>
   <footer>

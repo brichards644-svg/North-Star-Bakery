@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Us | North Star Bakery</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <p>North Star Bakery</p>
+    <p class="brand">North Star Bakery</p>
     <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -17,11 +18,13 @@
       </ul>
     </nav>
   </header>
-  <main>
+  <main class="about">
     <h1>About North Star Bakery</h1>
-    <img src="Bakery_c/bakery-storefront_c.png"
+    <div class="about-intro">
+    <img src="bakery-storefront_c.png"
          alt="Bakery storefront with bread and pastries in its window"
          width="300">
+    <div class="story-copy">
     <section>
       <h2>Our Story</h2>
       <p>North Star Bakery began with a simple idea: bring neighbors
@@ -35,7 +38,10 @@
         whenever possible. We make small batches to keep our baked
         goods fresh and reduce waste.</p>
     </section>
-    <section>
+    </div>
+    </div>
+    <div class="two-column">
+    <section class="panel">
       <h2>Meet Our Team</h2>
       <h3>Head Baker</h3>
       <p>Prepares our breads and oversees daily baking.</p>
@@ -44,15 +50,26 @@
       <h3>Customer Service Team</h3>
       <p>Welcomes customers and helps plan special orders.</p>
     </section>
-    <section>
+    <section class="panel">
       <h2>A Welcome from the Bakery</h2>
       <audio controls preload="metadata">
-        <source src="Bakery_c/bakery-welcome_c.mp3" type="audio/mpeg">
+        <source src="bakery-welcome_c.mp3" type="audio/mpeg">
         Your browser does not support embedded audio.
-        <a href="Bakery_c/bakery-welcome_c.mp3">Download our welcome audio</a>.
+        <a href="bakery-welcome_c.mp3">Download our welcome audio</a>.
       </audio>
       <p>Our bakery welcomes neighbors and visitors alike.
         Come in for fresh baked goods or ask about a special order.</p>
+    </section>
+    </div>
+    <section class="panel video-panel">
+      <h2>Behind the Scenes</h2>
+      <video controls preload="metadata" playsinline>
+        <source src="bakery-behind-scenes_c.mp4" type="video/mp4">
+        Your browser does not support embedded video.
+        <a href="bakery-behind-scenes_c.mp4">Download the behind-the-scenes video</a>.
+      </video>
+      <p>Take a look behind the scenes at North Star Bakery.
+        <a href="bakery-behind-scenes_c.mp4">Open the video directly</a>.</p>
     </section>
   </main>
   <footer>
